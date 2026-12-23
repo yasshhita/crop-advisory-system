@@ -1,0 +1,1797 @@
+[
+ {
+  "id": "rice",
+  "name": "Rice",
+  "hindi": "धान",
+  "category": "Cereal",
+  "seasons": [
+   "kharif",
+   "zaid"
+  ],
+  "soil_fit": {
+   "alluvial": 1.0,
+   "black": 0.7,
+   "red": 0.6,
+   "laterite": 0.6,
+   "sandy": 0.2,
+   "saline": 0.5,
+   "mountain": 0.6,
+   "peaty": 0.8
+  },
+  "temp_c": [
+   22.0,
+   32.0
+  ],
+  "water_mm": 1200,
+  "ph": [
+   5.0,
+   8.0
+  ],
+  "duration_days": 125,
+  "yield_t_ha": [
+   2.5,
+   6.0
+  ],
+  "npk_kg_ha": "120-60-40",
+  "states": [
+   "WB",
+   "UP",
+   "PB",
+   "OD",
+   "CG",
+   "AS",
+   "BR",
+   "TN",
+   "AP",
+   "TS",
+   "KL",
+   "JH",
+   "HR",
+   "TR",
+   "MN",
+   "GA",
+   "KA"
+  ],
+  "cost": 2,
+  "value": 2,
+  "flags": [
+   "flood",
+   "cereal"
+  ],
+  "risks": [
+   "Blast and brown planthopper",
+   "Water shortage at flowering"
+  ],
+  "tips": [
+   "Raise a nursery and transplant 20-25 day old seedlings",
+   "Keep shallow standing water through tillering and flowering",
+   "Split nitrogen into three doses"
+  ]
+ },
+ {
+  "id": "wheat",
+  "name": "Wheat",
+  "hindi": "गेहूं",
+  "category": "Cereal",
+  "seasons": [
+   "rabi"
+  ],
+  "soil_fit": {
+   "alluvial": 1.0,
+   "black": 0.8,
+   "red": 0.5,
+   "laterite": 0.3,
+   "sandy": 0.3,
+   "saline": 0.5,
+   "mountain": 0.6,
+   "peaty": 0.3
+  },
+  "temp_c": [
+   10.0,
+   22.0
+  ],
+  "water_mm": 450,
+  "ph": [
+   6.0,
+   8.0
+  ],
+  "duration_days": 125,
+  "yield_t_ha": [
+   2.5,
+   5.5
+  ],
+  "npk_kg_ha": "120-60-40",
+  "states": [
+   "UP",
+   "PB",
+   "HR",
+   "MP",
+   "RJ",
+   "BR",
+   "GJ",
+   "MH",
+   "UK",
+   "HP",
+   "JK",
+   "DL"
+  ],
+  "cost": 2,
+  "value": 2,
+  "flags": [
+   "cereal"
+  ],
+  "risks": [
+   "Yellow rust in cool humid spells",
+   "Heat stress at grain filling"
+  ],
+  "tips": [
+   "Sow by mid to late November",
+   "Give the first irrigation at crown root stage, about 21 days after sowing",
+   "Control grassy weeds before 35 days"
+  ]
+ },
+ {
+  "id": "maize",
+  "name": "Maize",
+  "hindi": "मक्का",
+  "category": "Cereal",
+  "seasons": [
+   "kharif",
+   "rabi",
+   "zaid"
+  ],
+  "soil_fit": {
+   "alluvial": 1.0,
+   "black": 0.7,
+   "red": 0.7,
+   "laterite": 0.5,
+   "sandy": 0.4,
+   "saline": 0.3,
+   "mountain": 0.8,
+   "peaty": 0.4
+  },
+  "temp_c": [
+   18.0,
+   30.0
+  ],
+  "water_mm": 500,
+  "ph": [
+   5.5,
+   7.8
+  ],
+  "duration_days": 100,
+  "yield_t_ha": [
+   2.5,
+   7.0
+  ],
+  "npk_kg_ha": "120-60-40",
+  "states": [
+   "KA",
+   "MP",
+   "MH",
+   "BR",
+   "TS",
+   "TN",
+   "UP",
+   "RJ",
+   "AP",
+   "HP",
+   "JK",
+   "SK",
+   "UK",
+   "WB"
+  ],
+  "cost": 2,
+  "value": 2,
+  "flags": [
+   "cereal"
+  ],
+  "risks": [
+   "Fall armyworm in the whorl",
+   "Waterlogging in the first month"
+  ],
+  "tips": [
+   "Use ridges so water drains freely",
+   "Scout the leaf whorl weekly for armyworm",
+   "Protect moisture at tasselling and silking"
+  ]
+ },
+ {
+  "id": "bajra",
+  "name": "Pearl millet",
+  "hindi": "बाजरा",
+  "category": "Millet",
+  "seasons": [
+   "kharif",
+   "zaid"
+  ],
+  "soil_fit": {
+   "alluvial": 0.7,
+   "black": 0.5,
+   "red": 0.7,
+   "laterite": 0.4,
+   "sandy": 1.0,
+   "saline": 0.6,
+   "mountain": 0.3,
+   "peaty": 0.1
+  },
+  "temp_c": [
+   25.0,
+   34.0
+  ],
+  "water_mm": 300,
+  "ph": [
+   6.0,
+   8.5
+  ],
+  "duration_days": 80,
+  "yield_t_ha": [
+   1.2,
+   3.5
+  ],
+  "npk_kg_ha": "80-40-20",
+  "states": [
+   "RJ",
+   "UP",
+   "HR",
+   "GJ",
+   "MH",
+   "MP",
+   "KA"
+  ],
+  "cost": 1,
+  "value": 1,
+  "flags": [
+   "cereal"
+  ],
+  "risks": [
+   "Downy mildew",
+   "Ergot in humid flowering weather"
+  ],
+  "tips": [
+   "Choose a downy mildew resistant hybrid",
+   "Sow with the first good monsoon rain",
+   "Thin plants to 10-15 cm spacing"
+  ]
+ },
+ {
+  "id": "jowar",
+  "name": "Sorghum",
+  "hindi": "ज्वार",
+  "category": "Millet",
+  "seasons": [
+   "kharif",
+   "rabi"
+  ],
+  "soil_fit": {
+   "alluvial": 0.6,
+   "black": 1.0,
+   "red": 0.8,
+   "laterite": 0.5,
+   "sandy": 0.5,
+   "saline": 0.6,
+   "mountain": 0.3,
+   "peaty": 0.2
+  },
+  "temp_c": [
+   21.0,
+   33.0
+  ],
+  "water_mm": 380,
+  "ph": [
+   6.0,
+   8.5
+  ],
+  "duration_days": 110,
+  "yield_t_ha": [
+   1.0,
+   3.5
+  ],
+  "npk_kg_ha": "80-40-40",
+  "states": [
+   "MH",
+   "KA",
+   "TS",
+   "AP",
+   "MP",
+   "TN",
+   "RJ"
+  ],
+  "cost": 1,
+  "value": 1,
+  "flags": [
+   "cereal"
+  ],
+  "risks": [
+   "Shoot fly on late sowing",
+   "Grain mould in wet harvest weather"
+  ],
+  "tips": [
+   "Sow early in the season window to escape shoot fly",
+   "Conserve moisture with one or two hoeings",
+   "Harvest as soon as grain hardens"
+  ]
+ },
+ {
+  "id": "ragi",
+  "name": "Finger millet",
+  "hindi": "रागी",
+  "category": "Millet",
+  "seasons": [
+   "kharif",
+   "rabi"
+  ],
+  "soil_fit": {
+   "alluvial": 0.6,
+   "black": 0.5,
+   "red": 1.0,
+   "laterite": 0.8,
+   "sandy": 0.5,
+   "saline": 0.6,
+   "mountain": 0.8,
+   "peaty": 0.3
+  },
+  "temp_c": [
+   18.0,
+   29.0
+  ],
+  "water_mm": 380,
+  "ph": [
+   4.8,
+   8.0
+  ],
+  "duration_days": 115,
+  "yield_t_ha": [
+   1.2,
+   3.5
+  ],
+  "npk_kg_ha": "50-40-25",
+  "states": [
+   "KA",
+   "TN",
+   "UK",
+   "MH",
+   "OD",
+   "AP",
+   "JH",
+   "CG"
+  ],
+  "cost": 1,
+  "value": 2,
+  "flags": [
+   "cereal"
+  ],
+  "risks": [
+   "Blast on neck and fingers",
+   "Early weed competition"
+  ],
+  "tips": [
+   "Transplant or drill in rows for easy weeding",
+   "Use a blast tolerant variety",
+   "Weed twice in the first 45 days"
+  ]
+ },
+ {
+  "id": "barley",
+  "name": "Barley",
+  "hindi": "जौ",
+  "category": "Cereal",
+  "seasons": [
+   "rabi"
+  ],
+  "soil_fit": {
+   "alluvial": 0.9,
+   "black": 0.6,
+   "red": 0.5,
+   "laterite": 0.3,
+   "sandy": 0.7,
+   "saline": 0.9,
+   "mountain": 0.6,
+   "peaty": 0.2
+  },
+  "temp_c": [
+   9.0,
+   21.0
+  ],
+  "water_mm": 300,
+  "ph": [
+   6.5,
+   8.7
+  ],
+  "duration_days": 115,
+  "yield_t_ha": [
+   2.0,
+   4.5
+  ],
+  "npk_kg_ha": "60-30-20",
+  "states": [
+   "RJ",
+   "UP",
+   "HR",
+   "PB",
+   "MP",
+   "UK",
+   "HP",
+   "JK"
+  ],
+  "cost": 1,
+  "value": 1,
+  "flags": [
+   "cereal"
+  ],
+  "risks": [
+   "Loose smut",
+   "Aphids on late sown crops"
+  ],
+  "tips": [
+   "Treat seed against smut before sowing",
+   "Sow in the first half of November",
+   "Give light irrigations at tillering and heading"
+  ]
+ },
+ {
+  "id": "chickpea",
+  "name": "Chickpea",
+  "hindi": "चना",
+  "category": "Pulse",
+  "seasons": [
+   "rabi"
+  ],
+  "soil_fit": {
+   "alluvial": 0.7,
+   "black": 1.0,
+   "red": 0.6,
+   "laterite": 0.3,
+   "sandy": 0.6,
+   "saline": 0.2,
+   "mountain": 0.3,
+   "peaty": 0.1
+  },
+  "temp_c": [
+   13.0,
+   25.0
+  ],
+  "water_mm": 280,
+  "ph": [
+   6.0,
+   8.5
+  ],
+  "duration_days": 110,
+  "yield_t_ha": [
+   0.8,
+   2.2
+  ],
+  "npk_kg_ha": "20-50-20",
+  "states": [
+   "MP",
+   "MH",
+   "RJ",
+   "KA",
+   "UP",
+   "AP",
+   "GJ",
+   "CG",
+   "JH",
+   "TS"
+  ],
+  "cost": 1,
+  "value": 2,
+  "flags": [
+   "legume"
+  ],
+  "risks": [
+   "Pod borer",
+   "Fusarium wilt in fields with repeated chickpea"
+  ],
+  "tips": [
+   "Treat seed with Rhizobium culture",
+   "Nip shoot tips at 30-40 days to promote branching",
+   "Put up pheromone traps before flowering"
+  ]
+ },
+ {
+  "id": "pigeonpea",
+  "name": "Pigeon pea",
+  "hindi": "अरहर",
+  "category": "Pulse",
+  "seasons": [
+   "kharif"
+  ],
+  "soil_fit": {
+   "alluvial": 0.8,
+   "black": 0.9,
+   "red": 0.8,
+   "laterite": 0.6,
+   "sandy": 0.5,
+   "saline": 0.2,
+   "mountain": 0.4,
+   "peaty": 0.1
+  },
+  "temp_c": [
+   22.0,
+   32.0
+  ],
+  "water_mm": 450,
+  "ph": [
+   5.5,
+   8.0
+  ],
+  "duration_days": 170,
+  "yield_t_ha": [
+   0.7,
+   2.0
+  ],
+  "npk_kg_ha": "20-50-20",
+  "states": [
+   "MH",
+   "KA",
+   "MP",
+   "UP",
+   "GJ",
+   "TS",
+   "JH",
+   "AP",
+   "OD",
+   "BR"
+  ],
+  "cost": 1,
+  "value": 2,
+  "flags": [
+   "legume"
+  ],
+  "risks": [
+   "Pod borer",
+   "Sterility mosaic and wilt"
+  ],
+  "tips": [
+   "Sow on ridges to avoid waterlogging",
+   "Intercrop with a short crop such as soybean or urad",
+   "Scout for pod borer from flowering"
+  ]
+ },
+ {
+  "id": "moong",
+  "name": "Green gram",
+  "hindi": "मूंग",
+  "category": "Pulse",
+  "seasons": [
+   "kharif",
+   "zaid"
+  ],
+  "soil_fit": {
+   "alluvial": 0.9,
+   "black": 0.7,
+   "red": 0.8,
+   "laterite": 0.6,
+   "sandy": 0.7,
+   "saline": 0.2,
+   "mountain": 0.3,
+   "peaty": 0.1
+  },
+  "temp_c": [
+   25.0,
+   35.0
+  ],
+  "water_mm": 280,
+  "ph": [
+   6.0,
+   7.8
+  ],
+  "duration_days": 65,
+  "yield_t_ha": [
+   0.5,
+   1.3
+  ],
+  "npk_kg_ha": "20-40-20",
+  "states": [
+   "RJ",
+   "MP",
+   "MH",
+   "KA",
+   "BR",
+   "UP",
+   "OD",
+   "AP",
+   "TN",
+   "PB",
+   "HR",
+   "GJ"
+  ],
+  "cost": 1,
+  "value": 2,
+  "flags": [
+   "legume"
+  ],
+  "risks": [
+   "Yellow mosaic virus spread by whitefly",
+   "Pod shattering at late harvest"
+  ],
+  "tips": [
+   "Use a yellow mosaic resistant variety",
+   "Treat seed with Rhizobium culture",
+   "Pick pods in two rounds as they mature"
+  ]
+ },
+ {
+  "id": "urad",
+  "name": "Black gram",
+  "hindi": "उड़द",
+  "category": "Pulse",
+  "seasons": [
+   "kharif",
+   "rabi",
+   "zaid"
+  ],
+  "soil_fit": {
+   "alluvial": 0.8,
+   "black": 0.9,
+   "red": 0.7,
+   "laterite": 0.5,
+   "sandy": 0.4,
+   "saline": 0.3,
+   "mountain": 0.3,
+   "peaty": 0.2
+  },
+  "temp_c": [
+   24.0,
+   34.0
+  ],
+  "water_mm": 300,
+  "ph": [
+   6.0,
+   7.8
+  ],
+  "duration_days": 80,
+  "yield_t_ha": [
+   0.5,
+   1.3
+  ],
+  "npk_kg_ha": "20-40-20",
+  "states": [
+   "MP",
+   "UP",
+   "AP",
+   "TN",
+   "MH",
+   "RJ",
+   "OD",
+   "WB",
+   "JH",
+   "KA"
+  ],
+  "cost": 1,
+  "value": 2,
+  "flags": [
+   "legume"
+  ],
+  "risks": [
+   "Yellow mosaic virus",
+   "Powdery mildew in cool humid weather"
+  ],
+  "tips": [
+   "Use a mosaic resistant variety",
+   "Drain standing water within a day",
+   "Keep the crop weed free for 30 days"
+  ]
+ },
+ {
+  "id": "lentil",
+  "name": "Lentil",
+  "hindi": "मसूर",
+  "category": "Pulse",
+  "seasons": [
+   "rabi"
+  ],
+  "soil_fit": {
+   "alluvial": 0.9,
+   "black": 0.8,
+   "red": 0.5,
+   "laterite": 0.3,
+   "sandy": 0.4,
+   "saline": 0.3,
+   "mountain": 0.5,
+   "peaty": 0.2
+  },
+  "temp_c": [
+   12.0,
+   24.0
+  ],
+  "water_mm": 250,
+  "ph": [
+   6.0,
+   8.0
+  ],
+  "duration_days": 115,
+  "yield_t_ha": [
+   0.7,
+   1.8
+  ],
+  "npk_kg_ha": "20-40-20",
+  "states": [
+   "MP",
+   "UP",
+   "WB",
+   "BR",
+   "JH",
+   "AS",
+   "RJ",
+   "UK"
+  ],
+  "cost": 1,
+  "value": 2,
+  "flags": [
+   "legume"
+  ],
+  "risks": [
+   "Rust and wilt",
+   "Aphids in cloudy weather"
+  ],
+  "tips": [
+   "Sow soon after rice harvest to use leftover moisture",
+   "Treat seed with Rhizobium culture",
+   "Give one light irrigation before flowering if possible"
+  ]
+ },
+ {
+  "id": "soybean",
+  "name": "Soybean",
+  "hindi": "सोयाबीन",
+  "category": "Oilseed",
+  "seasons": [
+   "kharif"
+  ],
+  "soil_fit": {
+   "alluvial": 0.7,
+   "black": 1.0,
+   "red": 0.6,
+   "laterite": 0.4,
+   "sandy": 0.3,
+   "saline": 0.2,
+   "mountain": 0.5,
+   "peaty": 0.2
+  },
+  "temp_c": [
+   21.0,
+   31.0
+  ],
+  "water_mm": 480,
+  "ph": [
+   6.0,
+   7.8
+  ],
+  "duration_days": 100,
+  "yield_t_ha": [
+   0.9,
+   2.5
+  ],
+  "npk_kg_ha": "20-60-40",
+  "states": [
+   "MP",
+   "MH",
+   "RJ",
+   "KA",
+   "TS",
+   "GJ",
+   "CG",
+   "MN",
+   "NL"
+  ],
+  "cost": 2,
+  "value": 2,
+  "flags": [
+   "legume"
+  ],
+  "risks": [
+   "Yellow mosaic virus",
+   "Girdle beetle and stem fly"
+  ],
+  "tips": [
+   "Sow only after about 100 mm of monsoon rain",
+   "Use broad beds and furrows on heavy soil",
+   "Test germination and treat seed before sowing"
+  ]
+ },
+ {
+  "id": "groundnut",
+  "name": "Groundnut",
+  "hindi": "मूंगफली",
+  "category": "Oilseed",
+  "seasons": [
+   "kharif",
+   "rabi",
+   "zaid"
+  ],
+  "soil_fit": {
+   "alluvial": 0.7,
+   "black": 0.5,
+   "red": 1.0,
+   "laterite": 0.6,
+   "sandy": 0.9,
+   "saline": 0.2,
+   "mountain": 0.2,
+   "peaty": 0.1
+  },
+  "temp_c": [
+   22.0,
+   33.0
+  ],
+  "water_mm": 480,
+  "ph": [
+   5.5,
+   7.5
+  ],
+  "duration_days": 115,
+  "yield_t_ha": [
+   1.0,
+   3.0
+  ],
+  "npk_kg_ha": "25-50-30",
+  "states": [
+   "GJ",
+   "RJ",
+   "AP",
+   "TN",
+   "KA",
+   "TS",
+   "MH",
+   "MP",
+   "OD"
+  ],
+  "cost": 2,
+  "value": 3,
+  "flags": [
+   "legume"
+  ],
+  "risks": [
+   "Tikka leaf spot",
+   "Aflatoxin from damp storage"
+  ],
+  "tips": [
+   "Apply gypsum at pegging",
+   "Avoid disturbing the soil after pegs form",
+   "Dry pods well before storage"
+  ]
+ },
+ {
+  "id": "mustard",
+  "name": "Mustard",
+  "hindi": "सरसों",
+  "category": "Oilseed",
+  "seasons": [
+   "rabi"
+  ],
+  "soil_fit": {
+   "alluvial": 1.0,
+   "black": 0.7,
+   "red": 0.5,
+   "laterite": 0.3,
+   "sandy": 0.8,
+   "saline": 0.7,
+   "mountain": 0.5,
+   "peaty": 0.1
+  },
+  "temp_c": [
+   11.0,
+   24.0
+  ],
+  "water_mm": 280,
+  "ph": [
+   6.0,
+   8.3
+  ],
+  "duration_days": 120,
+  "yield_t_ha": [
+   1.0,
+   2.5
+  ],
+  "npk_kg_ha": "80-40-40",
+  "states": [
+   "RJ",
+   "HR",
+   "UP",
+   "MP",
+   "WB",
+   "GJ",
+   "AS",
+   "BR",
+   "PB",
+   "JH",
+   "DL"
+  ],
+  "cost": 1,
+  "value": 2,
+  "flags": [],
+  "risks": [
+   "Aphid build-up in January",
+   "White rust"
+  ],
+  "tips": [
+   "Sow by the end of October",
+   "Give one irrigation at pre-flowering",
+   "Check for aphids weekly from flowering"
+  ]
+ },
+ {
+  "id": "sunflower",
+  "name": "Sunflower",
+  "hindi": "सूरजमुखी",
+  "category": "Oilseed",
+  "seasons": [
+   "kharif",
+   "rabi",
+   "zaid"
+  ],
+  "soil_fit": {
+   "alluvial": 0.9,
+   "black": 0.9,
+   "red": 0.8,
+   "laterite": 0.4,
+   "sandy": 0.5,
+   "saline": 0.5,
+   "mountain": 0.4,
+   "peaty": 0.1
+  },
+  "temp_c": [
+   18.0,
+   30.0
+  ],
+  "water_mm": 450,
+  "ph": [
+   6.3,
+   8.0
+  ],
+  "duration_days": 95,
+  "yield_t_ha": [
+   0.8,
+   2.2
+  ],
+  "npk_kg_ha": "60-60-40",
+  "states": [
+   "KA",
+   "OD",
+   "MH",
+   "AP",
+   "TS",
+   "HR",
+   "PB",
+   "BR",
+   "WB",
+   "TN"
+  ],
+  "cost": 2,
+  "value": 2,
+  "flags": [],
+  "risks": [
+   "Bird damage at maturity",
+   "Alternaria leaf blight"
+  ],
+  "tips": [
+   "Keep bees active at flowering for seed set",
+   "Avoid heavy rain at flowering when choosing sowing date",
+   "Irrigate at bud and seed filling stages"
+  ]
+ },
+ {
+  "id": "sesame",
+  "name": "Sesame",
+  "hindi": "तिल",
+  "category": "Oilseed",
+  "seasons": [
+   "kharif",
+   "zaid"
+  ],
+  "soil_fit": {
+   "alluvial": 0.8,
+   "black": 0.6,
+   "red": 0.8,
+   "laterite": 0.5,
+   "sandy": 0.9,
+   "saline": 0.1,
+   "mountain": 0.3,
+   "peaty": 0.1
+  },
+  "temp_c": [
+   25.0,
+   34.0
+  ],
+  "water_mm": 300,
+  "ph": [
+   5.5,
+   8.0
+  ],
+  "duration_days": 85,
+  "yield_t_ha": [
+   0.3,
+   1.0
+  ],
+  "npk_kg_ha": "40-20-20",
+  "states": [
+   "GJ",
+   "RJ",
+   "MP",
+   "UP",
+   "WB",
+   "TN",
+   "TS",
+   "OD",
+   "KA"
+  ],
+  "cost": 1,
+  "value": 3,
+  "flags": [],
+  "risks": [
+   "Phyllody disease",
+   "Waterlogging within hours of heavy rain"
+  ],
+  "tips": [
+   "Prepare a fine seedbed and sow shallow",
+   "Thin plants at 15-20 days",
+   "Harvest before capsules open"
+  ]
+ },
+ {
+  "id": "cotton",
+  "name": "Cotton",
+  "hindi": "कपास",
+  "category": "Fibre",
+  "seasons": [
+   "kharif"
+  ],
+  "soil_fit": {
+   "alluvial": 0.7,
+   "black": 1.0,
+   "red": 0.6,
+   "laterite": 0.3,
+   "sandy": 0.5,
+   "saline": 0.5,
+   "mountain": 0.2,
+   "peaty": 0.1
+  },
+  "temp_c": [
+   23.0,
+   33.0
+  ],
+  "water_mm": 700,
+  "ph": [
+   6.0,
+   8.4
+  ],
+  "duration_days": 170,
+  "yield_t_ha": [
+   1.0,
+   2.6
+  ],
+  "npk_kg_ha": "120-60-60",
+  "states": [
+   "GJ",
+   "MH",
+   "TS",
+   "KA",
+   "AP",
+   "RJ",
+   "HR",
+   "PB",
+   "MP",
+   "TN",
+   "OD"
+  ],
+  "cost": 3,
+  "value": 3,
+  "flags": [],
+  "risks": [
+   "Pink bollworm",
+   "Whitefly and leaf curl virus"
+  ],
+  "tips": [
+   "Finish sowing in the early monsoon window",
+   "Install pheromone traps for pink bollworm",
+   "Destroy stubble after the last picking"
+  ]
+ },
+ {
+  "id": "jute",
+  "name": "Jute",
+  "hindi": "जूट",
+  "category": "Fibre",
+  "seasons": [
+   "kharif"
+  ],
+  "soil_fit": {
+   "alluvial": 1.0,
+   "black": 0.4,
+   "red": 0.3,
+   "laterite": 0.4,
+   "sandy": 0.3,
+   "saline": 0.2,
+   "mountain": 0.2,
+   "peaty": 0.5
+  },
+  "temp_c": [
+   24.0,
+   33.0
+  ],
+  "water_mm": 800,
+  "ph": [
+   5.0,
+   7.5
+  ],
+  "duration_days": 125,
+  "yield_t_ha": [
+   2.0,
+   3.5
+  ],
+  "npk_kg_ha": "60-30-30",
+  "states": [
+   "WB",
+   "BR",
+   "AS",
+   "OD",
+   "ML",
+   "TR"
+  ],
+  "cost": 2,
+  "value": 2,
+  "flags": [
+   "flood"
+  ],
+  "risks": [
+   "Stem rot",
+   "Not enough clean water for retting"
+  ],
+  "tips": [
+   "Sow with pre-monsoon showers",
+   "Thin to 5-7 cm between plants",
+   "Plan a retting pond before harvest"
+  ]
+ },
+ {
+  "id": "sugarcane",
+  "name": "Sugarcane",
+  "hindi": "गन्ना",
+  "category": "Cash crop",
+  "seasons": [
+   "annual"
+  ],
+  "soil_fit": {
+   "alluvial": 1.0,
+   "black": 0.9,
+   "red": 0.7,
+   "laterite": 0.5,
+   "sandy": 0.3,
+   "saline": 0.4,
+   "mountain": 0.2,
+   "peaty": 0.3
+  },
+  "temp_c": [
+   20.0,
+   32.0
+  ],
+  "water_mm": 1900,
+  "ph": [
+   6.0,
+   8.2
+  ],
+  "duration_days": 360,
+  "yield_t_ha": [
+   50.0,
+   100.0
+  ],
+  "npk_kg_ha": "250-100-120",
+  "states": [
+   "UP",
+   "MH",
+   "KA",
+   "TN",
+   "BR",
+   "GJ",
+   "HR",
+   "PB",
+   "UK",
+   "AP"
+  ],
+  "cost": 3,
+  "value": 3,
+  "flags": [
+   "cereal"
+  ],
+  "risks": [
+   "Red rot",
+   "High water demand in summer"
+  ],
+  "tips": [
+   "Plant disease free setts",
+   "Use drip or trash mulch to save water",
+   "Earth up before the monsoon"
+  ]
+ },
+ {
+  "id": "potato",
+  "name": "Potato",
+  "hindi": "आलू",
+  "category": "Vegetable",
+  "seasons": [
+   "rabi"
+  ],
+  "soil_fit": {
+   "alluvial": 1.0,
+   "black": 0.4,
+   "red": 0.6,
+   "laterite": 0.5,
+   "sandy": 0.8,
+   "saline": 0.2,
+   "mountain": 0.8,
+   "peaty": 0.5
+  },
+  "temp_c": [
+   13.0,
+   21.0
+  ],
+  "water_mm": 450,
+  "ph": [
+   5.2,
+   7.5
+  ],
+  "duration_days": 100,
+  "yield_t_ha": [
+   15.0,
+   32.0
+  ],
+  "npk_kg_ha": "150-80-100",
+  "states": [
+   "UP",
+   "WB",
+   "BR",
+   "GJ",
+   "MP",
+   "PB",
+   "HR",
+   "AS",
+   "JH",
+   "HP",
+   "UK"
+  ],
+  "cost": 3,
+  "value": 3,
+  "flags": [],
+  "risks": [
+   "Late blight in cool foggy weather",
+   "Price drop at peak harvest"
+  ],
+  "tips": [
+   "Plant certified, well sprouted seed tubers",
+   "Earth up at 25-30 days",
+   "Stop irrigation 10 days before digging"
+  ]
+ },
+ {
+  "id": "onion",
+  "name": "Onion",
+  "hindi": "प्याज",
+  "category": "Vegetable",
+  "seasons": [
+   "kharif",
+   "rabi"
+  ],
+  "soil_fit": {
+   "alluvial": 0.9,
+   "black": 0.8,
+   "red": 0.7,
+   "laterite": 0.5,
+   "sandy": 0.7,
+   "saline": 0.2,
+   "mountain": 0.5,
+   "peaty": 0.3
+  },
+  "temp_c": [
+   15.0,
+   28.0
+  ],
+  "water_mm": 500,
+  "ph": [
+   6.0,
+   7.8
+  ],
+  "duration_days": 120,
+  "yield_t_ha": [
+   12.0,
+   28.0
+  ],
+  "npk_kg_ha": "100-50-50",
+  "states": [
+   "MH",
+   "KA",
+   "MP",
+   "GJ",
+   "RJ",
+   "BR",
+   "AP",
+   "TN",
+   "HR",
+   "OD"
+  ],
+  "cost": 3,
+  "value": 3,
+  "flags": [],
+  "risks": [
+   "Purple blotch and thrips",
+   "Storage rot"
+  ],
+  "tips": [
+   "Transplant 6-7 week old seedlings",
+   "Irrigate lightly and often because roots are shallow",
+   "Cure bulbs in shade before storage"
+  ]
+ },
+ {
+  "id": "tomato",
+  "name": "Tomato",
+  "hindi": "टमाटर",
+  "category": "Vegetable",
+  "seasons": [
+   "kharif",
+   "rabi",
+   "zaid"
+  ],
+  "soil_fit": {
+   "alluvial": 0.9,
+   "black": 0.7,
+   "red": 0.9,
+   "laterite": 0.6,
+   "sandy": 0.7,
+   "saline": 0.3,
+   "mountain": 0.7,
+   "peaty": 0.4
+  },
+  "temp_c": [
+   17.0,
+   28.0
+  ],
+  "water_mm": 550,
+  "ph": [
+   5.8,
+   7.5
+  ],
+  "duration_days": 120,
+  "yield_t_ha": [
+   18.0,
+   45.0
+  ],
+  "npk_kg_ha": "120-60-60",
+  "states": [
+   "MP",
+   "AP",
+   "KA",
+   "TN",
+   "OD",
+   "GJ",
+   "WB",
+   "MH",
+   "BR",
+   "CG",
+   "HP",
+   "TS"
+  ],
+  "cost": 3,
+  "value": 3,
+  "flags": [
+   "solanum"
+  ],
+  "risks": [
+   "Leaf curl virus spread by whitefly",
+   "Fruit borer"
+  ],
+  "tips": [
+   "Raise seedlings under insect net",
+   "Stake plants and mulch the bed",
+   "Water evenly to prevent fruit cracking"
+  ]
+ },
+ {
+  "id": "chilli",
+  "name": "Chilli",
+  "hindi": "मिर्च",
+  "category": "Spice",
+  "seasons": [
+   "kharif",
+   "rabi"
+  ],
+  "soil_fit": {
+   "alluvial": 0.8,
+   "black": 0.9,
+   "red": 0.8,
+   "laterite": 0.6,
+   "sandy": 0.5,
+   "saline": 0.3,
+   "mountain": 0.5,
+   "peaty": 0.3
+  },
+  "temp_c": [
+   20.0,
+   30.0
+  ],
+  "water_mm": 600,
+  "ph": [
+   6.0,
+   7.8
+  ],
+  "duration_days": 165,
+  "yield_t_ha": [
+   1.2,
+   4.0
+  ],
+  "npk_kg_ha": "100-50-50",
+  "states": [
+   "AP",
+   "TS",
+   "KA",
+   "MP",
+   "WB",
+   "TN",
+   "GJ",
+   "OD",
+   "MH"
+  ],
+  "cost": 3,
+  "value": 3,
+  "flags": [
+   "solanum"
+  ],
+  "risks": [
+   "Thrips and leaf curl",
+   "Fruit rot in wet weather"
+  ],
+  "tips": [
+   "Transplant 40-45 day old seedlings on raised beds",
+   "Use blue sticky traps for thrips",
+   "Dry pods on clean sheets"
+  ]
+ },
+ {
+  "id": "turmeric",
+  "name": "Turmeric",
+  "hindi": "हल्दी",
+  "category": "Spice",
+  "seasons": [
+   "annual"
+  ],
+  "soil_fit": {
+   "alluvial": 0.9,
+   "black": 0.7,
+   "red": 0.9,
+   "laterite": 0.8,
+   "sandy": 0.5,
+   "saline": 0.1,
+   "mountain": 0.6,
+   "peaty": 0.6
+  },
+  "temp_c": [
+   20.0,
+   31.0
+  ],
+  "water_mm": 1300,
+  "ph": [
+   5.0,
+   7.5
+  ],
+  "duration_days": 260,
+  "yield_t_ha": [
+   4.0,
+   8.0
+  ],
+  "npk_kg_ha": "60-50-120",
+  "states": [
+   "TS",
+   "MH",
+   "TN",
+   "AP",
+   "KA",
+   "OD",
+   "WB",
+   "ML",
+   "AS",
+   "KL",
+   "MZ"
+  ],
+  "cost": 3,
+  "value": 3,
+  "flags": [],
+  "risks": [
+   "Rhizome rot in poorly drained soil",
+   "Leaf blotch"
+  ],
+  "tips": [
+   "Plant healthy rhizomes on raised beds",
+   "Mulch with green leaves after planting",
+   "Rotate with a cereal to reduce rot"
+  ]
+ },
+ {
+  "id": "banana",
+  "name": "Banana",
+  "hindi": "केला",
+  "category": "Fruit",
+  "seasons": [
+   "annual"
+  ],
+  "soil_fit": {
+   "alluvial": 1.0,
+   "black": 0.8,
+   "red": 0.7,
+   "laterite": 0.6,
+   "sandy": 0.3,
+   "saline": 0.2,
+   "mountain": 0.2,
+   "peaty": 0.6
+  },
+  "temp_c": [
+   22.0,
+   32.0
+  ],
+  "water_mm": 1700,
+  "ph": [
+   5.8,
+   7.8
+  ],
+  "duration_days": 360,
+  "yield_t_ha": [
+   30.0,
+   65.0
+  ],
+  "npk_kg_ha": "300-100-400",
+  "states": [
+   "AP",
+   "MH",
+   "GJ",
+   "TN",
+   "KA",
+   "UP",
+   "BR",
+   "KL",
+   "WB",
+   "MP",
+   "AS"
+  ],
+  "cost": 3,
+  "value": 3,
+  "flags": [],
+  "risks": [
+   "Panama wilt",
+   "Wind damage to bunches"
+  ],
+  "tips": [
+   "Use tissue culture plants from a trusted nursery",
+   "Fertigate through drip in small doses",
+   "Prop plants once bunches form"
+  ]
+ },
+ {
+  "id": "cumin",
+  "name": "Cumin",
+  "hindi": "जीरा",
+  "category": "Spice",
+  "seasons": [
+   "rabi"
+  ],
+  "soil_fit": {
+   "alluvial": 0.6,
+   "black": 0.5,
+   "red": 0.3,
+   "laterite": 0.1,
+   "sandy": 0.9,
+   "saline": 0.4,
+   "mountain": 0.1,
+   "peaty": 0.1
+  },
+  "temp_c": [
+   14.0,
+   24.0
+  ],
+  "water_mm": 200,
+  "ph": [
+   6.8,
+   8.3
+  ],
+  "duration_days": 115,
+  "yield_t_ha": [
+   0.3,
+   0.8
+  ],
+  "npk_kg_ha": "30-20-0",
+  "states": [
+   "RJ",
+   "GJ"
+  ],
+  "cost": 2,
+  "value": 3,
+  "flags": [],
+  "risks": [
+   "Blight in cloudy humid weather",
+   "Wilt in repeated cumin fields"
+  ],
+  "tips": [
+   "Sow in the first half of November",
+   "Keep irrigation light and stop at grain filling",
+   "Rotate away from cumin for three years"
+  ]
+ },
+ {
+  "id": "peas",
+  "name": "Garden peas",
+  "hindi": "मटर",
+  "category": "Vegetable",
+  "seasons": [
+   "rabi"
+  ],
+  "soil_fit": {
+   "alluvial": 0.9,
+   "black": 0.7,
+   "red": 0.6,
+   "laterite": 0.4,
+   "sandy": 0.5,
+   "saline": 0.3,
+   "mountain": 0.9,
+   "peaty": 0.4
+  },
+  "temp_c": [
+   10.0,
+   20.0
+  ],
+  "water_mm": 300,
+  "ph": [
+   6.0,
+   7.8
+  ],
+  "duration_days": 95,
+  "yield_t_ha": [
+   5.0,
+   11.0
+  ],
+  "npk_kg_ha": "30-60-40",
+  "states": [
+   "UP",
+   "MP",
+   "HP",
+   "PB",
+   "JH",
+   "UK",
+   "BR",
+   "JK",
+   "HR"
+  ],
+  "cost": 2,
+  "value": 3,
+  "flags": [
+   "legume"
+  ],
+  "risks": [
+   "Powdery mildew",
+   "Frost at flowering"
+  ],
+  "tips": [
+   "Treat seed with Rhizobium culture",
+   "Irrigate lightly at flowering and pod filling",
+   "Pick pods every 7-10 days"
+  ]
+ },
+ {
+  "id": "cowpea",
+  "name": "Cowpea",
+  "hindi": "लोबिया",
+  "category": "Pulse",
+  "seasons": [
+   "kharif",
+   "zaid"
+  ],
+  "soil_fit": {
+   "alluvial": 0.8,
+   "black": 0.6,
+   "red": 0.9,
+   "laterite": 0.8,
+   "sandy": 0.8,
+   "saline": 0.4,
+   "mountain": 0.4,
+   "peaty": 0.2
+  },
+  "temp_c": [
+   23.0,
+   34.0
+  ],
+  "water_mm": 280,
+  "ph": [
+   5.5,
+   8.0
+  ],
+  "duration_days": 75,
+  "yield_t_ha": [
+   0.6,
+   1.5
+  ],
+  "npk_kg_ha": "20-40-20",
+  "states": [
+   "RJ",
+   "KA",
+   "KL",
+   "TN",
+   "MH",
+   "GJ",
+   "TR",
+   "NL",
+   "GA"
+  ],
+  "cost": 1,
+  "value": 2,
+  "flags": [
+   "legume"
+  ],
+  "risks": [
+   "Pod borer and aphids",
+   "Root rot in standing water"
+  ],
+  "tips": [
+   "Sow on well drained ground",
+   "Treat seed with Rhizobium culture",
+   "Return crop residue to the soil"
+  ]
+ },
+ {
+  "id": "ginger",
+  "name": "Ginger",
+  "hindi": "अदरक",
+  "category": "Spice",
+  "seasons": [
+   "annual"
+  ],
+  "soil_fit": {
+   "alluvial": 0.8,
+   "black": 0.5,
+   "red": 0.8,
+   "laterite": 0.8,
+   "sandy": 0.5,
+   "saline": 0.1,
+   "mountain": 0.8,
+   "peaty": 0.7
+  },
+  "temp_c": [
+   18.0,
+   29.0
+  ],
+  "water_mm": 1300,
+  "ph": [
+   5.0,
+   7.0
+  ],
+  "duration_days": 250,
+  "yield_t_ha": [
+   8.0,
+   20.0
+  ],
+  "npk_kg_ha": "75-50-50",
+  "states": [
+   "AS",
+   "ML",
+   "MZ",
+   "SK",
+   "KL",
+   "AR",
+   "NL",
+   "MN",
+   "KA",
+   "OD",
+   "HP",
+   "WB",
+   "TR"
+  ],
+  "cost": 3,
+  "value": 3,
+  "flags": [],
+  "risks": [
+   "Soft rot in waterlogged beds",
+   "Bacterial wilt"
+  ],
+  "tips": [
+   "Plant on raised beds with good drainage",
+   "Mulch heavily at planting",
+   "Use clean seed rhizomes and rotate fields"
+  ]
+ }
+]

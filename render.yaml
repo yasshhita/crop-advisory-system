@@ -1,0 +1,10 @@
+# Render Blueprint: one free service that serves both the API and the website.
+services:
+  - type: web
+    name: crop-advisory-system
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    # No OLLAMA_BASE_URL here: the free plan is too small to run Qwen, so this
+    # deployment uses the rules engine and says so on the page.

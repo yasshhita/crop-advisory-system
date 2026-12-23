@@ -1,0 +1,422 @@
+[
+ {
+  "code": "AP",
+  "name": "Andhra Pradesh",
+  "rain_mm": {
+   "kharif": 520,
+   "rabi": 320,
+   "zaid": 95
+  },
+  "mean_temp_c": {
+   "kharif": 29,
+   "rabi": 25,
+   "zaid": 31
+  }
+ },
+ {
+  "code": "AR",
+  "name": "Arunachal Pradesh",
+  "rain_mm": {
+   "kharif": 1700,
+   "rabi": 250,
+   "zaid": 700
+  },
+  "mean_temp_c": {
+   "kharif": 25,
+   "rabi": 15,
+   "zaid": 21
+  }
+ },
+ {
+  "code": "AS",
+  "name": "Assam",
+  "rain_mm": {
+   "kharif": 1450,
+   "rabi": 220,
+   "zaid": 560
+  },
+  "mean_temp_c": {
+   "kharif": 28,
+   "rabi": 19,
+   "zaid": 25
+  }
+ },
+ {
+  "code": "BR",
+  "name": "Bihar",
+  "rain_mm": {
+   "kharif": 1000,
+   "rabi": 85,
+   "zaid": 75
+  },
+  "mean_temp_c": {
+   "kharif": 30,
+   "rabi": 19,
+   "zaid": 29
+  }
+ },
+ {
+  "code": "CG",
+  "name": "Chhattisgarh",
+  "rain_mm": {
+   "kharif": 1140,
+   "rabi": 90,
+   "zaid": 45
+  },
+  "mean_temp_c": {
+   "kharif": 28,
+   "rabi": 21,
+   "zaid": 31
+  }
+ },
+ {
+  "code": "DL",
+  "name": "Delhi",
+  "rain_mm": {
+   "kharif": 560,
+   "rabi": 65,
+   "zaid": 35
+  },
+  "mean_temp_c": {
+   "kharif": 31,
+   "rabi": 17,
+   "zaid": 29
+  }
+ },
+ {
+  "code": "GA",
+  "name": "Goa",
+  "rain_mm": {
+   "kharif": 3000,
+   "rabi": 150,
+   "zaid": 100
+  },
+  "mean_temp_c": {
+   "kharif": 27,
+   "rabi": 27,
+   "zaid": 29
+  }
+ },
+ {
+  "code": "GJ",
+  "name": "Gujarat",
+  "rain_mm": {
+   "kharif": 720,
+   "rabi": 25,
+   "zaid": 10
+  },
+  "mean_temp_c": {
+   "kharif": 30,
+   "rabi": 23,
+   "zaid": 31
+  }
+ },
+ {
+  "code": "HR",
+  "name": "Haryana",
+  "rain_mm": {
+   "kharif": 430,
+   "rabi": 65,
+   "zaid": 35
+  },
+  "mean_temp_c": {
+   "kharif": 31,
+   "rabi": 17,
+   "zaid": 28
+  }
+ },
+ {
+  "code": "HP",
+  "name": "Himachal Pradesh",
+  "rain_mm": {
+   "kharif": 735,
+   "rabi": 250,
+   "zaid": 240
+  },
+  "mean_temp_c": {
+   "kharif": 22,
+   "rabi": 10,
+   "zaid": 18
+  }
+ },
+ {
+  "code": "JK",
+  "name": "Jammu and Kashmir",
+  "rain_mm": {
+   "kharif": 550,
+   "rabi": 300,
+   "zaid": 330
+  },
+  "mean_temp_c": {
+   "kharif": 22,
+   "rabi": 8,
+   "zaid": 17
+  }
+ },
+ {
+  "code": "JH",
+  "name": "Jharkhand",
+  "rain_mm": {
+   "kharif": 1020,
+   "rabi": 110,
+   "zaid": 80
+  },
+  "mean_temp_c": {
+   "kharif": 28,
+   "rabi": 20,
+   "zaid": 29
+  }
+ },
+ {
+  "code": "KA",
+  "name": "Karnataka",
+  "rain_mm": {
+   "kharif": 850,
+   "rabi": 190,
+   "zaid": 140
+  },
+  "mean_temp_c": {
+   "kharif": 26,
+   "rabi": 24,
+   "zaid": 28
+  }
+ },
+ {
+  "code": "KL",
+  "name": "Kerala",
+  "rain_mm": {
+   "kharif": 2020,
+   "rabi": 520,
+   "zaid": 360
+  },
+  "mean_temp_c": {
+   "kharif": 27,
+   "rabi": 27,
+   "zaid": 29
+  }
+ },
+ {
+  "code": "MP",
+  "name": "Madhya Pradesh",
+  "rain_mm": {
+   "kharif": 950,
+   "rabi": 70,
+   "zaid": 15
+  },
+  "mean_temp_c": {
+   "kharif": 28,
+   "rabi": 20,
+   "zaid": 31
+  }
+ },
+ {
+  "code": "MH",
+  "name": "Maharashtra",
+  "rain_mm": {
+   "kharif": 1000,
+   "rabi": 90,
+   "zaid": 25
+  },
+  "mean_temp_c": {
+   "kharif": 28,
+   "rabi": 23,
+   "zaid": 31
+  }
+ },
+ {
+  "code": "MN",
+  "name": "Manipur",
+  "rain_mm": {
+   "kharif": 1000,
+   "rabi": 180,
+   "zaid": 330
+  },
+  "mean_temp_c": {
+   "kharif": 25,
+   "rabi": 16,
+   "zaid": 22
+  }
+ },
+ {
+  "code": "ML",
+  "name": "Meghalaya",
+  "rain_mm": {
+   "kharif": 2700,
+   "rabi": 300,
+   "zaid": 700
+  },
+  "mean_temp_c": {
+   "kharif": 24,
+   "rabi": 16,
+   "zaid": 21
+  }
+ },
+ {
+  "code": "MZ",
+  "name": "Mizoram",
+  "rain_mm": {
+   "kharif": 1700,
+   "rabi": 280,
+   "zaid": 480
+  },
+  "mean_temp_c": {
+   "kharif": 25,
+   "rabi": 19,
+   "zaid": 24
+  }
+ },
+ {
+  "code": "NL",
+  "name": "Nagaland",
+  "rain_mm": {
+   "kharif": 1100,
+   "rabi": 190,
+   "zaid": 340
+  },
+  "mean_temp_c": {
+   "kharif": 25,
+   "rabi": 16,
+   "zaid": 22
+  }
+ },
+ {
+  "code": "OD",
+  "name": "Odisha",
+  "rain_mm": {
+   "kharif": 1150,
+   "rabi": 150,
+   "zaid": 130
+  },
+  "mean_temp_c": {
+   "kharif": 29,
+   "rabi": 23,
+   "zaid": 30
+  }
+ },
+ {
+  "code": "PB",
+  "name": "Punjab",
+  "rain_mm": {
+   "kharif": 440,
+   "rabi": 95,
+   "zaid": 55
+  },
+  "mean_temp_c": {
+   "kharif": 31,
+   "rabi": 16,
+   "zaid": 27
+  }
+ },
+ {
+  "code": "RJ",
+  "name": "Rajasthan",
+  "rain_mm": {
+   "kharif": 435,
+   "rabi": 25,
+   "zaid": 15
+  },
+  "mean_temp_c": {
+   "kharif": 31,
+   "rabi": 20,
+   "zaid": 31
+  }
+ },
+ {
+  "code": "SK",
+  "name": "Sikkim",
+  "rain_mm": {
+   "kharif": 1600,
+   "rabi": 200,
+   "zaid": 600
+  },
+  "mean_temp_c": {
+   "kharif": 20,
+   "rabi": 10,
+   "zaid": 16
+  }
+ },
+ {
+  "code": "TN",
+  "name": "Tamil Nadu",
+  "rain_mm": {
+   "kharif": 330,
+   "rabi": 480,
+   "zaid": 125
+  },
+  "mean_temp_c": {
+   "kharif": 30,
+   "rabi": 26,
+   "zaid": 31
+  }
+ },
+ {
+  "code": "TS",
+  "name": "Telangana",
+  "rain_mm": {
+   "kharif": 740,
+   "rabi": 110,
+   "zaid": 60
+  },
+  "mean_temp_c": {
+   "kharif": 29,
+   "rabi": 24,
+   "zaid": 32
+  }
+ },
+ {
+  "code": "TR",
+  "name": "Tripura",
+  "rain_mm": {
+   "kharif": 1450,
+   "rabi": 220,
+   "zaid": 620
+  },
+  "mean_temp_c": {
+   "kharif": 28,
+   "rabi": 21,
+   "zaid": 27
+  }
+ },
+ {
+  "code": "UP",
+  "name": "Uttar Pradesh",
+  "rain_mm": {
+   "kharif": 830,
+   "rabi": 75,
+   "zaid": 30
+  },
+  "mean_temp_c": {
+   "kharif": 31,
+   "rabi": 18,
+   "zaid": 29
+  }
+ },
+ {
+  "code": "UK",
+  "name": "Uttarakhand",
+  "rain_mm": {
+   "kharif": 1165,
+   "rabi": 170,
+   "zaid": 160
+  },
+  "mean_temp_c": {
+   "kharif": 25,
+   "rabi": 13,
+   "zaid": 22
+  }
+ },
+ {
+  "code": "WB",
+  "name": "West Bengal",
+  "rain_mm": {
+   "kharif": 1370,
+   "rabi": 170,
+   "zaid": 240
+  },
+  "mean_temp_c": {
+   "kharif": 29,
+   "rabi": 21,
+   "zaid": 29
+  }
+ }
+]
