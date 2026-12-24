@@ -18,7 +18,6 @@ def test_dataset():
     assert len(crops()) >= 20 and len(states()) == 30 and sum(WEIGHTS.values()) == 100
 
 
-# Well-known pairings: if these break, the scoring is wrong whatever the code says.
 @pytest.mark.parametrize("expected,kw", [
     ("chickpea", {}),
     ("wheat", dict(state="PB", soil="alluvial", irrigation="assured", goal="max_yield")),

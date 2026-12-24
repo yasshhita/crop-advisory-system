@@ -1,4 +1,3 @@
-# Stage 1: build the React app
 FROM node:22-alpine AS web
 WORKDIR /web
 COPY frontend/package*.json ./
@@ -6,7 +5,6 @@ RUN npm ci
 COPY frontend/ ./
 RUN npm run build
 
-# Stage 2: run FastAPI, which also serves the built files
 FROM python:3.13-slim
 WORKDIR /srv
 ENV PYTHONUNBUFFERED=1

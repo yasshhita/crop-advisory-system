@@ -1,4 +1,3 @@
-# Windows: builds the website, installs the backend and starts everything on http://localhost:8000
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 function Check($what) { if ($LASTEXITCODE -ne 0) { throw "$what failed" } }

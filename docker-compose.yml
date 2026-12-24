@@ -1,4 +1,3 @@
-# Full stack on one machine you control: docker compose up --build
 services:
   ollama:
     image: ollama/ollama

@@ -15,7 +15,7 @@ const toPayload = (f) => ({
 export default function App() {
   const [farm, setFarm] = useState(START);
   const [options, setOptions] = useState({ states: [], crops: [] });
-  const [result, setResult] = useState(null); // { data, farm } - farm as it was when submitted
+  const [result, setResult] = useState(null);
   const [selected, setSelected] = useState(null);
   const [insight, setInsight] = useState({ status: "idle" });
   const [busy, setBusy] = useState(false);
@@ -36,7 +36,7 @@ export default function App() {
   }
 
   async function submit() {
-    pending.current?.abort(); // a newer request replaces an older one
+    pending.current?.abort();
     const controller = (pending.current = new AbortController());
     const payload = toPayload(farm);
     setBusy(true);
@@ -46,7 +46,7 @@ export default function App() {
       setResult({ data, payload });
       setSelected(data.crops[0].id);
       requestAnimationFrame(() => resultsRef.current?.scrollIntoView({ block: "start" }));
-      loadInsight(payload, controller.signal); // slower, so it must not block the ranking
+      loadInsight(payload, controller.signal);
     } catch (e) {
       if (e.name !== "AbortError") setError(e.message);
     } finally {

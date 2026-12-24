@@ -1,4 +1,3 @@
-"""Measure real latency on your machine.  Usage: python scripts/benchmark.py [url] [runs]"""
 import json
 import statistics
 import sys

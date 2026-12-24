@@ -1,4 +1,3 @@
-"""Every shape that crosses the API or comes back from the LLM."""
 from enum import Enum
 from typing import Literal
 
@@ -38,7 +37,6 @@ class Goal(str, Enum):
 
 
 class FarmInput(BaseModel):
-    """What the farmer tells us. No free text, so nothing can inject a prompt."""
     model_config = ConfigDict(extra="forbid")
 
     state: str = Field(pattern=r"^[A-Z]{2}$", examples=["MP"])
@@ -84,7 +82,6 @@ class Recommendation(BaseModel):
 
 
 class Insight(BaseModel):
-    """The LLM must return exactly this. Pydantic AI enforces it."""
     recommended_crop: str = Field(description="Exact name of one crop from the shortlist")
     summary: str = Field(description="Two short sentences for the farmer, plain words")
     why: list[str] = Field(min_length=2, max_length=3, description="Reasons drawn from the facts")

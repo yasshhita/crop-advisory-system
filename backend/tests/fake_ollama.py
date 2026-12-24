@@ -1,4 +1,3 @@
-"""Stand-in for Ollama's OpenAI-compatible endpoint, for tests only. Not an LLM."""
 import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from threading import Thread
@@ -8,8 +7,6 @@ GOOD = {"recommended_crop": "Chickpea", "summary": "Chickpea suits this field.",
 
 
 class FakeOllama:
-    """Replies with each queued item in turn, repeating the last one."""
-
     def __init__(self, replies, port=0):
         self.requests = []
         fake = self

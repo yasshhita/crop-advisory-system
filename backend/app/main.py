@@ -1,4 +1,3 @@
-"""HTTP layer: routes, validation and serving the built React app."""
 import time
 from pathlib import Path
 
@@ -30,7 +29,6 @@ def health() -> dict:
 
 @app.get("/api/options")
 def options() -> dict:
-    """Lists the form needs, so the frontend never hardcodes data."""
     return {"states": [{"code": s["code"], "name": s["name"]} for s in states().values()],
             "crops": [{"id": c["id"], "name": c["name"]} for c in sorted(crops().values(), key=lambda c: c["name"])]}
 
@@ -46,7 +44,6 @@ def post_recommend(farm: FarmInput) -> Recommendation:
 
 @app.post("/api/insight", response_model=InsightResponse)
 async def post_insight(farm: FarmInput) -> InsightResponse:
-    """Slower call. The server re-ranks, so a client cannot feed the model fake facts."""
     validate(farm)
     ranked, _ = recommend(farm)
     return await advisor.advise(farm, ranked)

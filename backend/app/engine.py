@@ -1,8 +1,3 @@
-"""Rules engine: scores every crop for one farm and explains each score.
-
-No LLM here. The same input always gives the same ranking, it runs in about a
-millisecond, and every number can be traced to app/data/*.json.
-"""
 import json
 from functools import lru_cache
 from pathlib import Path
@@ -11,15 +6,13 @@ from .schemas import CropResult, Factor, FarmInput
 
 DATA = Path(__file__).parent / "data"
 WEIGHTS = {"Soil": 25, "Water": 25, "Temperature": 20, "Region": 10, "Goal": 20}
-QUINTAL_PER_ACRE = 4.047  # 1 tonne/hectare = 10 quintal / 2.471 acre
+QUINTAL_PER_ACRE = 4.047
 
-# Share of rain a crop can use, and moisture (mm) the soil carries into rabi.
 SOIL_WATER = {
     "alluvial": (0.70, 130), "black": (0.75, 180), "red": (0.60, 80),
     "laterite": (0.55, 80), "sandy": (0.50, 40), "saline": (0.55, 80),
     "mountain": (0.60, 120), "peaty": (0.75, 180),
 }
-# Share of the shortfall that irrigation can fill.
 IRRIGATION_COVER = {"rainfed": 0.0, "limited": 0.5, "assured": 1.0}
 
 
@@ -42,12 +35,10 @@ def is_annual(crop: dict) -> bool:
 
 
 def in_season(crop: dict, season: str) -> bool:
-    # Year-long crops are planted from late winter through the start of the monsoon.
     return season in crop["seasons"] or (is_annual(crop) and season in ("zaid", "kharif"))
 
 
 def water_supply(farm: FarmInput, state: dict, crop: dict) -> tuple[float, float]:
-    """Return (seasonal rain in mm, share of the crop's water need that is met)."""
     usable, stored = SOIL_WATER[farm.soil.value]
     rain = state["rain_mm"]
     season_rain = sum(rain.values()) if is_annual(crop) else rain[farm.season.value]
@@ -86,10 +77,9 @@ def score_crop(crop: dict, farm: FarmInput, state: dict) -> CropResult:
     soil = crop["soil_fit"][farm.soil.value]
     rain, water = water_supply(farm, state, crop)
     mean_temp, temp = temperature(farm, state, crop)
-    # crop["states"] lists main growing states first, so earlier means better proven there.
     grown = crop["states"]
     region = 1 - 0.3 * grown.index(farm.state) / len(grown) if farm.state in grown else 0.3
-    growing = min(soil, water, temp)  # the scarcest factor limits growth (Liebig's law)
+    growing = min(soil, water, temp)
     goal, goal_reason = goal_score(farm.goal.value, crop, growing)
 
     parts = {
@@ -102,7 +92,6 @@ def score_crop(crop: dict, farm: FarmInput, state: dict) -> CropResult:
     total = sum(WEIGHTS[k] * v for k, (v, _) in parts.items())
     notes: list[str] = []
 
-    # A good average must not hide one factor that would kill the crop.
     if growing < 0.6:
         total *= 0.55 + 0.75 * growing
         weakest = min(("Soil", soil), ("Water", water), ("Temperature", temp), key=lambda p: p[1])[0]

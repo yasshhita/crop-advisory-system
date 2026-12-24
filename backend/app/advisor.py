@@ -1,8 +1,3 @@
-"""LLM layer: Qwen, served by Ollama, called through Pydantic AI.
-
-The engine has already chosen the crops. Qwen only explains them, and its answer
-is checked before anyone sees it. If anything fails, a rules-based answer is used.
-"""
 import asyncio
 import logging
 import re
@@ -35,7 +30,7 @@ class Shortlist:
 
 
 agent: Agent[Shortlist, Insight] = Agent(
-    output_type=NativeOutput(Insight),  # Ollama constrains decoding to the JSON schema
+    output_type=NativeOutput(Insight),
     deps_type=Shortlist,
     instructions=INSTRUCTIONS,
     retries=1,
@@ -44,7 +39,6 @@ agent: Agent[Shortlist, Insight] = Agent(
 
 @agent.output_validator
 def check(ctx: RunContext[Shortlist], out: Insight) -> Insight:
-    """A valid shape is not the same as a safe answer, so check the content too."""
     names = {n.lower(): n for n in ctx.deps.names}
     if out.recommended_crop.strip().lower() not in names:
         raise ModelRetry(f"recommended_crop must be one of: {', '.join(ctx.deps.names)}")
@@ -91,7 +85,7 @@ class Advisor:
             base = base if base.endswith("/v1") else base + "/v1"
             self.model = OllamaModel(settings.ollama_model, provider=OllamaProvider(base_url=base))
         self._cache: OrderedDict[str, Insight] = OrderedDict()
-        self._lock = asyncio.Lock()  # small machines run one generation at a time
+        self._lock = asyncio.Lock()
 
     async def advise(self, farm: FarmInput, ranked: list[CropResult]) -> InsightResponse:
         start = time.perf_counter()
@@ -105,7 +99,7 @@ class Advisor:
         if not self.enabled:
             return reply(rules_insight(top), "rules", note="No local model is connected to this server.")
 
-        key = build_prompt(farm, top)  # everything the model sees, so equal prompts share an answer
+        key = build_prompt(farm, top)
         try:
             async with asyncio.timeout(settings.llm_timeout_seconds):
                 async with self._lock:
@@ -120,6 +114,6 @@ class Advisor:
                     if len(self._cache) > settings.cache_size:
                         self._cache.popitem(last=False)
                     return reply(result.output, "llm")
-        except Exception as exc:  # advice must survive any model failure
+        except Exception as exc:
             log.warning("LLM failed, using rules: %s: %s", type(exc).__name__, exc)
             return reply(rules_insight(top), "rules", note="The local model did not give a usable answer in time.")
